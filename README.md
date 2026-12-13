@@ -2,7 +2,7 @@
 
 A starter kit for growing a Personal AI -- a system that operates on behalf of one person, improves through use, and reflects their priorities and vocabulary.
 
-Nurtured by [Kwaai](https://kwaai.ai) as a community resource.
+Nurtured by [Kwaai](https://kwaai.org) as a community resource.
 
 ## Quick Start
 
